@@ -1,0 +1,15 @@
+{
+  "publisher_model": "Qwen/Qwen3-8B",
+  "publisher_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+  "served_model": "qwen3:8b",
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "api": "ollama",
+  "urls": ["http://127.0.0.1:11500"],
+  "thinking": true,
+  "think_cap": 2048,
+  "k": 1,
+  "k_extra": 0,
+  "min_chains": 1,
+  "max_chains": 1,
+  "parallel": 4
+}

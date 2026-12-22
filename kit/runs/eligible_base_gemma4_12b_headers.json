@@ -1,0 +1,21 @@
+{
+  "repo": "google/gemma-4-12B-it",
+  "revision": "43c9d014b231474fa7212dbb48a762566c2b255d",
+  "license": "apache-2.0",
+  "total_parameters": 11959730224,
+  "tensor_count": 677,
+  "files": [
+    {
+      "name": "model.safetensors",
+      "size_bytes": 23919549408,
+      "publisher_sha256": "5a84cb313260ac447237b890387116dfa8682e49a6b44bc585ae8353abbff18d",
+      "header_sha256": "d8b49f990225888acc5734bd55e2c269404d24b5a7dc2d3122be4f75500d8fb4"
+    }
+  ],
+  "publisher_headers_verified": true,
+  "publisher_hashes_verified": false,
+  "counting": "all stored tensor elements at the pinned publisher revision; header byte-range audit",
+  "limitation": "Base payloads not downloaded/hashed locally; listed publisher SHA256 values are declared. Packaged quantized artifact must be hashed locally and pinned separately.",
+  "publisher_metadata_sha256": "5466730297b23b0a1cd0b5d6267abf04d039b4ba376216c118fea8b5da61babc",
+  "artifacts": []
+}

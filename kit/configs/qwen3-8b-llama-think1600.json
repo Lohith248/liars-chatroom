@@ -1,0 +1,23 @@
+{
+  "publisher_model": "Qwen/Qwen3-8B",
+  "publisher_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+  "base_manifest": "runs/eligible_base_qwen3_8b_headers.json",
+  "model_file": "eligible-models/Qwen3-8B-Q4_K_M.gguf",
+  "quant_repo": "Qwen/Qwen3-8B-GGUF",
+  "quant_revision": "7c41481f57cb95916b40956ab2f0b139b296d974",
+  "served_model": "eligible-qwen3",
+  "model_digest": "d98cdcbd03e17ce47681435b5150e34c1417f50b5c0019dd560e4882c5745785",
+  "api": "llamacpp",
+  "runtime_commit": "b1b770d90d94cad9e9ea5b993bdbc383a522fb28",
+  "urls": [
+    "http://127.0.0.1:11600/v1"
+  ],
+  "thinking": true,
+  "think_cap": 1600,
+  "k": 1,
+  "k_extra": 0,
+  "min_chains": 1,
+  "max_chains": 1,
+  "parallel": 8,
+  "pass": "chain"
+}

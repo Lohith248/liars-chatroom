@@ -1,0 +1,83 @@
+[
+  {
+    "model": "Qwen/Qwen3-8B",
+    "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "safetensors": {
+      "parameters": {
+        "BF16": 8190735360
+      },
+      "total": 8190735360
+    },
+    "gated": false,
+    "source": "https://huggingface.co/api/models/Qwen/Qwen3-8B"
+  },
+  {
+    "model": "nvidia/NVIDIA-Nemotron-Nano-9B-v2",
+    "revision": "6533e8de2c68e4536bf7c411d7a3ce5734111476",
+    "safetensors": {
+      "parameters": {
+        "BF16": 8888227328
+      },
+      "total": 8888227328
+    },
+    "gated": false,
+    "source": "https://huggingface.co/api/models/nvidia/NVIDIA-Nemotron-Nano-9B-v2"
+  },
+  {
+    "model": "Qwen/Qwen3-14B",
+    "revision": "40c069824f4251a91eefaf281ebe4c544efd3e18",
+    "safetensors": {
+      "parameters": {
+        "BF16": 14768307200
+      },
+      "total": 14768307200
+    },
+    "gated": false,
+    "source": "https://huggingface.co/api/models/Qwen/Qwen3-14B"
+  },
+  {
+    "model": "google/gemma-3-12b-it",
+    "revision": "96b6f1eccf38110c56df3a15bffe176da04bfd80",
+    "safetensors": {
+      "parameters": {
+        "BF16": 12187325040
+      },
+      "total": 12187325040
+    },
+    "gated": "manual",
+    "source": "https://huggingface.co/api/models/google/gemma-3-12b-it"
+  },
+  {
+    "model": "Qwen/Qwen3.5-9B",
+    "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "safetensors": {
+      "parameters": {
+        "BF16": 9653100528,
+        "F32": 3840
+      },
+      "total": 9653104368
+    },
+    "gated": false,
+    "source": "https://huggingface.co/api/models/Qwen/Qwen3.5-9B"
+  },
+  {
+    "model": "microsoft/Phi-4-reasoning",
+    "revision": "1de18ec97600877ce63dbf60c73b998da99f0195",
+    "safetensors": {
+      "parameters": {
+        "BF16": 14659507200
+      },
+      "total": 14659507200
+    },
+    "gated": false,
+    "source": "https://huggingface.co/api/models/microsoft/Phi-4-reasoning"
+  },
+  {
+    "model": "google/gemma-4-12B-it",
+    "revision": "43c9d014b231474fa7212dbb48a762566c2b255d",
+    "safetensors": {"parameters": {"BF16": 11959730224}, "total": 11959730224},
+    "license": "apache-2.0",
+    "gated": false,
+    "source": "https://huggingface.co/api/models/google/gemma-4-12B-it/revision/43c9d014b231474fa7212dbb48a762566c2b255d"
+  }
+]

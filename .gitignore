@@ -1,0 +1,6 @@
+__pycache__/
+/development/runs/
+data/
+*.gguf
+runtime/
+eligible-models/

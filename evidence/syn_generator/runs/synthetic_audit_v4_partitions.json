@@ -1,0 +1,116 @@
+{
+  "source_sha256": "05b62945487f7dffbe3e212e9504a56ce511cfaf44a88b201c689edc59ec0503",
+  "families": {
+    "average": {
+      "structural_samples": 1000,
+      "day_wrap_label_counterexamples": 0
+    },
+    "battery": {
+      "structural_samples": 1000,
+      "day_wrap_label_counterexamples": 31
+    },
+    "bus_timetable": {
+      "structural_samples": 1000,
+      "day_wrap_label_counterexamples": 0
+    },
+    "call_log": {
+      "structural_samples": 1000,
+      "day_wrap_label_counterexamples": 0
+    },
+    "capacity_units": {
+      "structural_samples": 1000,
+      "day_wrap_label_counterexamples": 0
+    },
+    "constant_speed": {
+      "structural_samples": 1000,
+      "day_wrap_label_counterexamples": 0
+    },
+    "day_count": {
+      "structural_samples": 1000,
+      "day_wrap_label_counterexamples": 0
+    },
+    "first_arrival": {
+      "structural_samples": 1000,
+      "day_wrap_label_counterexamples": 0
+    },
+    "floors": {
+      "structural_samples": 1000,
+      "day_wrap_label_counterexamples": 0
+    },
+    "loan_period": {
+      "structural_samples": 1000,
+      "day_wrap_label_counterexamples": 0
+    },
+    "lockers": {
+      "structural_samples": 1000,
+      "day_wrap_label_counterexamples": 0
+    },
+    "membership": {
+      "structural_samples": 1000,
+      "day_wrap_label_counterexamples": 0
+    },
+    "printer": {
+      "structural_samples": 1000,
+      "day_wrap_label_counterexamples": 0
+    },
+    "queue": {
+      "structural_samples": 1000,
+      "day_wrap_label_counterexamples": 0
+    },
+    "recipe_ratio": {
+      "structural_samples": 1000,
+      "day_wrap_label_counterexamples": 0
+    },
+    "relative_date": {
+      "structural_samples": 1000,
+      "day_wrap_label_counterexamples": 0
+    },
+    "talk_schedule": {
+      "structural_samples": 1000,
+      "day_wrap_label_counterexamples": 0
+    },
+    "timezone": {
+      "structural_samples": 1000,
+      "day_wrap_label_counterexamples": 0
+    },
+    "transfer_rooms": {
+      "structural_samples": 1000,
+      "day_wrap_label_counterexamples": 0
+    },
+    "weight_limit": {
+      "structural_samples": 1000,
+      "day_wrap_label_counterexamples": 0
+    }
+  },
+  "excluded_from_both_partitions": [
+    "battery"
+  ],
+  "effective_partitions": {
+    "synthetic_train_families": [
+      "talk_schedule",
+      "day_count",
+      "call_log",
+      "first_arrival",
+      "lockers",
+      "printer",
+      "membership",
+      "constant_speed",
+      "weight_limit",
+      "bus_timetable",
+      "timezone"
+    ],
+    "synthetic_eval_families": [
+      "average",
+      "floors",
+      "loan_period",
+      "recipe_ratio",
+      "transfer_rooms",
+      "capacity_units",
+      "relative_date",
+      "queue"
+    ]
+  },
+  "status": "PARTIAL: structure and one executable temporal-boundary obligation only",
+  "semantic_gold_certified": false,
+  "reason": "A marked lie before the evidence start time can be true that morning; clock formatting wraps next-day battery claims without a date. Drop the entire affected generator family, not just observed bad rows. Model agreement is not independent label verification."
+}

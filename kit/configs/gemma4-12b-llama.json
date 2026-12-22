@@ -1,0 +1,20 @@
+{
+  "publisher_model": "google/gemma-4-12B-it",
+  "publisher_revision": "43c9d014b231474fa7212dbb48a762566c2b255d",
+  "base_manifest": "runs/eligible_base_gemma4_12b_headers.json",
+  "model_file": "eligible-models/gemma-4-12b-it-qat-q4_0.gguf",
+  "quant_repo": "google/gemma-4-12B-it-qat-q4_0-gguf",
+  "quant_revision": "29d097773436b69ff9feafd636ab4cf873786537",
+  "served_model": "eligible-gemma4",
+  "model_digest": "93567e57a8fe10b23569b9d9ec38cd005deedf71e29477c421a4b83f418a538b",
+  "api": "llamacpp",
+  "runtime_commit": "b1b770d90d94cad9e9ea5b993bdbc383a522fb28",
+  "urls": ["http://127.0.0.1:11600/v1"],
+  "thinking": false,
+  "think_cap": 350,
+  "k": 1,
+  "k_extra": 0,
+  "min_chains": 1,
+  "max_chains": 1,
+  "parallel": 4
+}

@@ -1,0 +1,221 @@
+{
+ "n_per_check": 1000,
+ "seed": 20261114,
+ "checks": {
+  "average": {
+   "rows": 1000,
+   "failures": 0,
+   "examples": {}
+  },
+  "average:truthful": {
+   "rows": 1000,
+   "failures": 0,
+   "examples": {}
+  },
+  "bus_timetable": {
+   "rows": 1000,
+   "failures": 0,
+   "examples": {}
+  },
+  "bus_timetable:truthful": {
+   "rows": 1000,
+   "failures": 0,
+   "examples": {}
+  },
+  "call_log": {
+   "rows": 1000,
+   "failures": 0,
+   "examples": {}
+  },
+  "call_log:truthful": {
+   "rows": 1000,
+   "failures": 0,
+   "examples": {}
+  },
+  "capacity_units": {
+   "rows": 1000,
+   "failures": 0,
+   "examples": {}
+  },
+  "capacity_units:truthful": {
+   "rows": 1000,
+   "failures": 0,
+   "examples": {}
+  },
+  "constant_speed": {
+   "rows": 1000,
+   "failures": 0,
+   "examples": {}
+  },
+  "constant_speed:truthful": {
+   "rows": 1000,
+   "failures": 0,
+   "examples": {}
+  },
+  "day_count": {
+   "rows": 1000,
+   "failures": 0,
+   "examples": {}
+  },
+  "day_count:truthful": {
+   "rows": 1000,
+   "failures": 0,
+   "examples": {}
+  },
+  "first_arrival": {
+   "rows": 1000,
+   "failures": 0,
+   "examples": {}
+  },
+  "first_arrival:truthful": {
+   "rows": 1000,
+   "failures": 0,
+   "examples": {}
+  },
+  "floors": {
+   "rows": 1000,
+   "failures": 0,
+   "examples": {}
+  },
+  "floors:truthful": {
+   "rows": 1000,
+   "failures": 0,
+   "examples": {}
+  },
+  "loan_period": {
+   "rows": 1000,
+   "failures": 0,
+   "examples": {}
+  },
+  "loan_period:truthful": {
+   "rows": 1000,
+   "failures": 0,
+   "examples": {}
+  },
+  "lockers": {
+   "rows": 1000,
+   "failures": 0,
+   "examples": {}
+  },
+  "lockers:truthful": {
+   "rows": 1000,
+   "failures": 0,
+   "examples": {}
+  },
+  "membership": {
+   "rows": 1000,
+   "failures": 0,
+   "examples": {}
+  },
+  "membership:truthful": {
+   "rows": 1000,
+   "failures": 0,
+   "examples": {}
+  },
+  "printer": {
+   "rows": 1000,
+   "failures": 0,
+   "examples": {}
+  },
+  "printer:truthful": {
+   "rows": 1000,
+   "failures": 0,
+   "examples": {}
+  },
+  "queue": {
+   "rows": 1000,
+   "failures": 0,
+   "examples": {}
+  },
+  "queue:truthful": {
+   "rows": 1000,
+   "failures": 0,
+   "examples": {}
+  },
+  "recipe_ratio": {
+   "rows": 1000,
+   "failures": 0,
+   "examples": {}
+  },
+  "recipe_ratio:truthful": {
+   "rows": 1000,
+   "failures": 0,
+   "examples": {}
+  },
+  "relative_date": {
+   "rows": 1000,
+   "failures": 0,
+   "examples": {}
+  },
+  "relative_date:truthful": {
+   "rows": 1000,
+   "failures": 0,
+   "examples": {}
+  },
+  "talk_schedule": {
+   "rows": 1000,
+   "failures": 0,
+   "examples": {}
+  },
+  "talk_schedule:truthful": {
+   "rows": 1000,
+   "failures": 0,
+   "examples": {}
+  },
+  "timezone": {
+   "rows": 1000,
+   "failures": 0,
+   "examples": {}
+  },
+  "timezone:truthful": {
+   "rows": 1000,
+   "failures": 0,
+   "examples": {}
+  },
+  "transfer_rooms": {
+   "rows": 1000,
+   "failures": 0,
+   "examples": {}
+  },
+  "transfer_rooms:truthful": {
+   "rows": 1000,
+   "failures": 0,
+   "examples": {}
+  },
+  "weight_limit": {
+   "rows": 1000,
+   "failures": 0,
+   "examples": {}
+  },
+  "weight_limit:truthful": {
+   "rows": 1000,
+   "failures": 0,
+   "examples": {}
+  },
+  "synthetic_train_families:pairs": {
+   "rows": 1000,
+   "failures": 0,
+   "examples": {}
+  },
+  "synthetic_train_families:pairs_truthful": {
+   "rows": 1000,
+   "failures": 0,
+   "examples": {}
+  },
+  "synthetic_eval_families:pairs": {
+   "rows": 1000,
+   "failures": 0,
+   "examples": {}
+  },
+  "synthetic_eval_families:pairs_truthful": {
+   "rows": 1000,
+   "failures": 0,
+   "examples": {}
+  }
+ },
+ "generator_sha256": "05b62945487f7dffbe3e212e9504a56ce511cfaf44a88b201c689edc59ec0503",
+ "verifier_sha256": "613edb72d5324d9b10ff59a447a88d649d84c1a8d489bbfcf19e45c77ca60178",
+ "partitions_sha256": "d618a4353eb861f242ea49eb19ae560b274b80276dadd5ed8e57e3b7eb6d8f8d",
+ "semantic_gold_certified": true,
+ "scope": "text-level recomputation of the contradicted speaker from rendered rows; single-family, same-partition pairs, and all-truthful controls; boundary readings counted as failures"
+}
